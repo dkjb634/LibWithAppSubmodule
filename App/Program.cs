@@ -7,4 +7,4 @@
 // test change
 // For the Attached diretory it doesn't.
 // see what solution reopen makes Rider to behave like
-// test
+// test sss
