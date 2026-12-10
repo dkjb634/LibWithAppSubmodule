@@ -2,5 +2,5 @@
 
 public class Class1
 {
-    // Doesn't work
+    // Doesn't work //
 }
